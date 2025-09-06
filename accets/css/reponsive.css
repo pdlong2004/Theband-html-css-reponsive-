@@ -1,0 +1,58 @@
+/* Mobile width <740px */
+@media screen and (max-width:46.1875em) {
+    .s-width-full{
+        width: 100% !important;
+    }
+    
+    .s-col-full {
+        width: 100% !important;
+    }
+
+    .s-mt-8{
+        margin-top: 8px !important;
+    }
+
+    #nav{
+      display: block;
+    }
+
+    #nav > li {
+        display: block
+    }
+
+    #nav .supnav{
+        position: initial;
+        background-color: #333;
+    }
+
+    #nav .supnav a {
+        color: #fff;
+        padding:5px 42px;
+    }
+
+    #header{
+        overflow: hidden;
+    }
+
+    #header .mobile-btn{
+        display: block;
+    }
+
+    #header .search-btn{
+        display: none;
+    } 
+
+    #content .member-img{
+        width: 60%;
+    }
+
+    .modal-content {
+        width: 90%;
+    }
+
+    .contact-submit-btn {
+        font-size: 18px;
+    }
+
+
+}
